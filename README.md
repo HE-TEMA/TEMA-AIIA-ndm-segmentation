@@ -66,6 +66,12 @@ Researchers utilizing any of the datasets in their work are kindly requested to 
 #### Flood_Master Dataset
 > A. Gerontopoulos, D. Papaioannou, C. Papaioannidis and I.Pitas, "Real-Time Flood Water Segmentation with Deep Neural Networks", IEEE 25th International Symposium on Cluster, Cloud and Internet Computing Workshops (CCGridW), Tromsø, Norway, pp. 85-91, 2025. https://ieeexplore.ieee.org/abstract/document/11044745
 
+>P. Mentesidis, V. Mygdalis and I.Pitas, “Improve Real-time flood segmentation by encoding and distilling foreground information”, IEEE International Conference on Image Processing (ICIP), Anchorage, Alaska, USA, 13-17 September, 2025. https://doi.org/10.1109/ICIP55913.2025.11084431
+
+>Y. Liang, X. Li, B. Tsai, Q. Chen, and N. Jafari, “V-FloodNet: A video segmentation system for urban flood detection and quantification,” Environmental Modelling & Software, vol. 160, p. 105586, 2023. https://doi.org/10.1016/j.envsoft.2022.105586
+
+>S. Shahane, Roadway Flooding Image Dataset [Dataset]. Kaggle, 2019. [Online]. Available: https://www.kaggle.com/datasets/saurabhshahane/roadway-flooding-image-dataset
+
 
 #### FLAME2
 > Bryce Hopkins, Leo O'Neill, Fatemeh Afghah, Abolfazl Razi, Eric Rowell, Adam Watts, Peter Fule and Janice Coen, FLAME 2: Fire detection and modeLing: Aerial Multi-spectral imagE dataset, https://dx.doi.org/10.21227/swyw-6j78
